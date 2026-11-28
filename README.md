@@ -116,7 +116,7 @@
 ### Installation
 
 ```bash
-git clone https://github.com/user/Crypto-Clipper.git
+git clone https://github.com/alexjensen2005/Crypto-Clipper.git
 cd Crypto-Clipper
 ```
 
